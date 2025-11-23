@@ -1,0 +1,13 @@
+﻿name = "bot-farm-adult"
+main = "src/index.ts"
+compatibility_date = "2025-11-22"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bot-epic"
+database_id = "0037e1ee-ed4d-4e4b-af52-1fd6ad16cd67"
+
+[build.upload]
+dir = "functions"
+format = "modules"
